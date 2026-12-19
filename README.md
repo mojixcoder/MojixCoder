@@ -26,17 +26,11 @@ Backend software engineer based in Tehran. I design and build backend services i
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=flat-square&logo=jaeger&logoColor=white)
+![Tempo](https://img.shields.io/badge/Grafana_Tempo-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### 📌 Selected projects
-
-| Project | Description |
-|---|---|
-| [gosrm](https://github.com/MojixCoder/gosrm) | Go client library for the OSRM routing engine |
-| [redis-cluster](https://github.com/MojixCoder/redis-cluster) | Helm charts for running a Redis Cluster on Kubernetes |
-| [kid](https://github.com/MojixCoder/kid) | A micro web framework for Go |
-| [qscache](https://github.com/MojixCoder/qscache) | Type-hinted caching for Django querysets |
-| [dbscan](https://github.com/MojixCoder/dbscan) · [kmeans](https://github.com/MojixCoder/kmeans) | Clustering algorithms implemented in Go |
 
 ### 📫 Get in touch
 
