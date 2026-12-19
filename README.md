@@ -1,12 +1,18 @@
 # Hi, I'm Mojtaba 👋
 
-Backend software engineer based in Tehran. I design and build backend services in **Go**, along with the data stores, messaging and infrastructure behind them, from the first API to running it in production on Kubernetes.
+Backend engineer based in Tehran. I build and scale backend systems for high-traffic products, and I've grown from engineer to technical lead along the way. I enjoy hard technical problems as much as building the teams that solve them.
+
+- ⚡ **Distributed systems**: latency-critical services, event-driven architectures and messaging at scale
+- 🗺️ **Geo-spatial systems**: location, routing and ETA services
+- 🤖 **Agentic AI**: building AI agents and agentic commerce, with AI-assisted development as part of everyday work
+- 📈 **Reliability & observability**: running production systems with solid monitoring, tracing and CI/CD
 
 ### 🛠 Tech stack
 
 **Languages**<br>
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 **Databases**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -27,6 +33,7 @@ Backend software engineer based in Tehran. I design and build backend services i
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
 ![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=flat-square&logo=jaeger&logoColor=white)
 ![Tempo](https://img.shields.io/badge/Grafana_Tempo-F46800?style=flat-square&logo=grafana&logoColor=white)
