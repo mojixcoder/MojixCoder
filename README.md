@@ -1,20 +1,44 @@
-# Hello there 👋
-```go
-type SoftwareEngineer struct {
-    Languages []string
-    Databases []string
-    Tools     []string
-}
+# Hi, I'm Mojtaba 👋
 
-var MojixCoder = SoftwareEngineer{
-    Languages: []string{"Go", "Python"},
-    Databases: []string{"PostgreSQL", "MySQL", "Redis", "MongoDB", "Cassandra"},
-    Tools:     []string{"Git", "Gitlab", "Docker", "Nginx", "RabbitMQ", "Nats", "Prometheus", "Kubernetes"},
-}
-```
+Backend software engineer based in Tehran. I design and build backend services in **Go**, along with the data stores, messaging and infrastructure behind them, from the first API to running it in production on Kubernetes.
 
-## 🌐 Socials
+### 🛠 Tech stack
 
-[![Linkedin Badge](https://img.shields.io/badge/-mojixcoder-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/mojtaba-arezoomand-163710204/)](https://www.linkedin.com/in/mojtaba-arezoomand-163710204/)
-[![Gmail Badge](https://img.shields.io/badge/-mojixcoder@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:mojixcoder@gmail.com)](mailto:mojixcoder@gmail.com)
-[![Twitter Badge](https://img.shields.io/badge/-mojixcoder-blue?style=flat-square&logo=twitter&logoColor=white&link=https://twitter.com/MojixCoder)](https://twitter.com/MojtabaAr99)
+**Languages**<br>
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Databases**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
+
+**Messaging**<br>
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
+
+**Infrastructure & tooling**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### 📌 Selected projects
+
+| Project | Description |
+|---|---|
+| [gosrm](https://github.com/MojixCoder/gosrm) | Go client library for the OSRM routing engine |
+| [redis-cluster](https://github.com/MojixCoder/redis-cluster) | Helm charts for running a Redis Cluster on Kubernetes |
+| [kid](https://github.com/MojixCoder/kid) | A micro web framework for Go |
+| [qscache](https://github.com/MojixCoder/qscache) | Type-hinted caching for Django querysets |
+| [dbscan](https://github.com/MojixCoder/dbscan) · [kmeans](https://github.com/MojixCoder/kmeans) | Clustering algorithms implemented in Go |
+
+### 📫 Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mojtaba-arezoomand-163710204/)
+[![Email](https://img.shields.io/badge/Email-mojixcoder@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mojixcoder@gmail.com)
